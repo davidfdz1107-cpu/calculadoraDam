@@ -13,3 +13,5 @@ desarrollada en Java para practicar el uso
 de git y GitHub 
 
 proyecto para practicar
+
+repositorio sincronizado
