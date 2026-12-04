@@ -20,5 +20,3 @@ public int restar(int a, int b) {
 } 
 
 //borrar este mensaje
-
-//este comentario se va a eliminar
